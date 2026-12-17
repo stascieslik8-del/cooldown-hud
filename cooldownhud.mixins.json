@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.cooldown.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CooldownMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
